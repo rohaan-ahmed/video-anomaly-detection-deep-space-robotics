@@ -23,4 +23,4 @@ Open the notebook in Jupyter and run the cells in order. It expects a GPU for tr
 
 Graduate research work at the University of Toronto, motivated by Canadarm3 and lunar surface operations, where bandwidth and delay rule out streaming everything home for review.
 
-Demo video stays in the original repository: https://github.com/rohaan-ahmed/Master-Repository
+Presentation video is included in this repository.
